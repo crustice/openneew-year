@@ -48,14 +48,14 @@ let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
+  salutation: "Happy New Year, My Best Friend!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Terima kasih sudah jadi sahabat terbaik sepanjang tahun 2026 ini. Setiap obrolan random, cerita sederhana, dan tawa nggak jelas yang kita bagi bareng bikin tahun ini terasa jauh lebih seru dan ringan.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "Dari momen pertama yang kocak sampai hari-hari paling spontan dan tak terduga, semua kenangan itu selalu jadi hal yang paling aku syukuri. Terima kasih sudah selalu ada, mau dengerin semua ceritaku, dan jadi tempat paling nyaman buat jadi diri sendiri.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "Untuk tahun 2027, semoga kamu selalu sehat, bahagia, dikelilingi hal-hal baik, dan semua mimpi yang kamu kejar bisa satu per satu terwujud. Ayo kita buat lebih banyak kenangan seru lagi bareng sebagai sahabat di tahun yang baru!",
+  signature: "ashilla",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
